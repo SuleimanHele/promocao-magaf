@@ -1,7 +1,7 @@
-import marketingImg from "@/assets/cursos/marketing-digital.png";
-import trafegoImg from "@/assets/cursos/trafego-pago.png";
-import importacaoImg from "@/assets/cursos/importacao.png";
-import iaImg from "@/assets/cursos/inteligencia artificial.png";
+import marketingImg from "@/assets/cursos/marketing-digital.webp";
+import trafegoImg from "@/assets/cursos/trafego-pago.webp";
+import importacaoImg from "@/assets/cursos/importacao.webp";
+import iaImg from "@/assets/cursos/inteligencia artificial.webp";
 
 export interface Formation {
   id: number;

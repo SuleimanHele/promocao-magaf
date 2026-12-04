@@ -9,11 +9,11 @@ import { courseSchedule } from "@/lib/magaf-content";
 import logoMagaf from "@/assets/LOGO CENTRO MAGAF.png";
 
 // Imagens da pasta src/assets/aula/
-import formadorImg from "@/assets/aula/formador.jpg";
-import grupoCertificadosImg from "@/assets/aula/grupo-certificados.jpg";
-import sala1Img from "@/assets/aula/sala-1.jpg";
-import sala2Img from "@/assets/aula/sala-2.jpg";
-import sala3Img from "@/assets/aula/sala-3.jpg";
+import formadorImg from "@/assets/aula/formador.webp";
+import grupoCertificadosImg from "@/assets/aula/grupo-certificados.webp";
+import sala1Img from "@/assets/aula/sala-1.webp";
+import sala2Img from "@/assets/aula/sala-2.webp";
+import sala3Img from "@/assets/aula/sala-3.webp";
 
 const BACKGROUNDS = [
   { src: grupoCertificadosImg, alt: "Grupo de formandos com certificados" },
