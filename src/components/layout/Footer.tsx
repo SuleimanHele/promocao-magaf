@@ -1,8 +1,6 @@
 import { 
   Instagram, 
   Facebook, 
-  Linkedin, 
-  Youtube, 
   MapPin, 
   Phone, 
   Mail, 
@@ -81,8 +79,8 @@ const Footer = () => {
               </li>
               <li className="flex items-start gap-2">
                 <Mail className="h-4 w-4 mt-0.5 shrink-0 text-[#E10600]" />
-                <a href="mailto:geral@magaf.co.ao" className="hover:text-[#E10600] transition">
-                  geral@magaf.co.ao
+                <a href="mailto:geral@magaf.ao" className="hover:text-[#E10600] transition">
+                  geral@magaf.ao
                 </a>
               </li>
               <li className="flex items-start gap-2">
@@ -91,17 +89,23 @@ const Footer = () => {
               </li>
             </ul>
             <div className="mt-5 flex items-center gap-3 text-white/60">
-              <a href="#" target="_blank" rel="noreferrer" aria-label="Instagram" className="hover:text-[#E10600] transition">
+              <a 
+                href="https://www.instagram.com/magaf.ao" // Substitui pelo link real do Instagram
+                target="_blank" 
+                rel="noreferrer" 
+                aria-label="Instagram" 
+                className="hover:text-[#E10600] transition"
+              >
                 <Instagram className="h-5 w-5" />
               </a>
-              <a href="#" target="_blank" rel="noreferrer" aria-label="Facebook" className="hover:text-[#E10600] transition">
+              <a 
+                href="https://www.facebook.com/magaf.ao" // Substitui pelo link real do Facebook
+                target="_blank" 
+                rel="noreferrer" 
+                aria-label="Facebook" 
+                className="hover:text-[#E10600] transition"
+              >
                 <Facebook className="h-5 w-5" />
-              </a>
-              <a href="#" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="hover:text-[#E10600] transition">
-                <Linkedin className="h-5 w-5" />
-              </a>
-              <a href="#" target="_blank" rel="noreferrer" aria-label="YouTube" className="hover:text-[#E10600] transition">
-                <Youtube className="h-5 w-5" />
               </a>
               <a 
                 href={whatsappUrl(GENERAL_MESSAGE)} 
