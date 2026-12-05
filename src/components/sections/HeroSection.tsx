@@ -119,7 +119,7 @@ const HeroSection = () => {
               id="hero-title"
               className="text-4xl font-extrabold leading-[1.1] tracking-tight md:text-5xl lg:text-6xl"
             >
-              Centro De Formação<br />
+              Centro de Formação<br />
               <span className="flex items-center justify-center gap-3 text-[#E10600]">
                 Digital <motion.div
                   animate={{ rotate: [0, 10, -10, 0] }}
