@@ -67,7 +67,7 @@ export const courseBenefits: string[] = [
 
 export const courseSchedule: CourseSchedule = {
   durationDays: 2,
-  location: "Kilamba – G-27",
+  location: "Luanda-Angola",
   startTime: "09:00",
   endTime: "17:00",
   availableDays: "Segunda a sábado",

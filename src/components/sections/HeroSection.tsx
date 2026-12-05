@@ -110,7 +110,7 @@ const HeroSection = () => {
             {/* Etiqueta de Promoção */}
             <motion.div variants={itemVariants} className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#E10600]/30 bg-[#E10600]/10 px-4 py-1.5 text-sm font-semibold text-[#E10600] backdrop-blur-sm">
               <Gift className="h-4 w-4" />
-              <span>Promoção de Natal</span>
+              <span>MAGAF</span>
             </motion.div>
 
             {/* Título Principal */}
@@ -119,9 +119,9 @@ const HeroSection = () => {
               id="hero-title"
               className="text-4xl font-extrabold leading-[1.1] tracking-tight md:text-5xl lg:text-6xl"
             >
-              Promoção de <br />
+              Centro De Formação<br />
               <span className="flex items-center justify-center gap-3 text-[#E10600]">
-                Natal <motion.div
+                Digital <motion.div
                   animate={{ rotate: [0, 10, -10, 0] }}
                   transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
                 >
@@ -188,19 +188,6 @@ const HeroSection = () => {
               <p className="font-bold text-white">
                 {courseSchedule.durationDays} dias <span className="text-sm font-normal text-white/60">por curso</span>
               </p>
-            </div>
-          </div>
-
-          <div className="hidden h-10 w-px bg-white/10 lg:block" />
-
-          {/* 2. Local */}
-          <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#E10600]/20 text-[#E10600]">
-              <MapPin className="h-5 w-5" />
-            </div>
-            <div>
-              <p className="text-xs font-medium uppercase tracking-wider text-white/50">Local</p>
-              <p className="font-bold text-white">{courseSchedule.location}</p>
             </div>
           </div>
 
