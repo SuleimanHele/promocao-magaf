@@ -4,6 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <!-- ===================== GOOGLE TAG MANAGER ===================== -->
+    <!-- Colocado o mais alto possível no <head> -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQV634V7"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <!-- ===================== FIM GOOGLE TAG MANAGER ===================== -->
+
     <!-- ===================== SEO ===================== -->
     <title>MAGAF | Centro de Formação Digital em Angola</title>
     <meta
@@ -20,7 +30,7 @@
     <!-- URL Canónica -->
     <link rel="canonical" href="https://formacoes.magaf.ao" />
 
-    <!-- ===================== OPEN GRAPH (Facebook, WhatsApp, LinkedIn) ===================== -->
+    <!-- ===================== OPEN GRAPH ===================== -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="MAGAF | Centro de Formação Digital em Angola" />
     <meta
@@ -41,7 +51,6 @@
     <meta name="twitter:image" content="https://formacoes.magaf.ao/og-image.jpg" />
 
     <!-- ===================== FAVICONS ===================== -->
-    <!-- Apontando para os ficheiros que já tens na pasta public/ -->
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
@@ -59,6 +68,14 @@
     />
   </head>
   <body>
+    <!-- ===================== GOOGLE TAG MANAGER (NOSCRIPT) ===================== -->
+    <!-- Colocado imediatamente após a abertura do <body> -->
+    <noscript>
+      <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KQV634V7"
+      height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- ===================== FIM GOOGLE TAG MANAGER (NOSCRIPT) ===================== -->
+
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
