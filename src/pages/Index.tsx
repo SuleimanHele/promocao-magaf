@@ -1,15 +1,14 @@
 import Navbar from "@/components/layout/Navbar";
 import HeroSection from "@/components/sections/HeroSection";
-import AboutSection from "@/components/sections/AboutSection";
 import CoursesSection from "@/components/sections/CoursesSection";
-import FaqSection from "@/components/sections/FaqSection";
 import ContactSection from "@/components/sections/ContactSection";
 import Footer from "@/components/layout/Footer";
 import FloatingWhatsApp from "@/components/layout/FloatingWhatsApp";
 
 const Index = () => {
   return (
-    <main className="min-h-screen">
+    // Adicionado pt-16 para compensar a altura da Navbar (h-16 = 64px)
+    <main className="min-h-screen pt-16">
       <Navbar />
       <HeroSection /> 
       <CoursesSection />

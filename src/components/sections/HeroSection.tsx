@@ -1,12 +1,9 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence, type Variants } from "framer-motion";
-import { ArrowRight, MapPin, Clock, CalendarDays, CalendarCheck, Gift, Trees } from "lucide-react";
+import { ArrowRight, Clock, CalendarDays, CalendarCheck, Gift, GraduationCap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { courseSchedule } from "@/lib/magaf-content";
-
-// Importação do logo
-import logoMagaf from "@/assets/LOGO CENTRO MAGAF.png";
 
 // Imagens da pasta src/assets/aula/
 import formadorImg from "@/assets/aula/formador.webp";
@@ -23,14 +20,11 @@ const BACKGROUNDS = [
   { src: formadorImg, alt: "Formador da MAGAF" },
 ];
 
-// Tipagem explícita com Variants
 const containerVariants: Variants = {
   hidden: { opacity: 0 },
   visible: {
     opacity: 1,
-    transition: {
-      staggerChildren: 0.2,
-    },
+    transition: { staggerChildren: 0.2 },
   },
 };
 
@@ -49,7 +43,7 @@ const HeroSection = () => {
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrent((prev) => (prev + 1) % BACKGROUNDS.length);
-    }, 5000); // 5 segundos por imagem
+    }, 5000);
 
     return () => clearInterval(interval);
   }, []);
@@ -88,8 +82,8 @@ const HeroSection = () => {
         className="pointer-events-none absolute inset-0 z-0 opacity-20 [background-image:linear-gradient(rgba(255,255,255,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.06)_1px,transparent_1px)] [background-size:56px_56px] [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_85%)]"
       />
 
-      {/* Conteúdo Animado */}
-      <div className="site-container relative z-10 pt-32 pb-20 md:pt-40 md:pb-28">
+      {/* Conteúdo Animado - Aumentei o pt para 40 (160px) no mobile */}
+      <div className="site-container relative z-10 pt-40 pb-20 md:pt-48 md:pb-28">
         <motion.div
           variants={containerVariants}
           initial="hidden"
@@ -97,19 +91,14 @@ const HeroSection = () => {
           className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2"
         >
           
-          <div className="mx-auto flex max-w-xl flex-col items-center text-center">
+          <div className="mx-auto flex w-full max-w-xl flex-col items-center text-center">
             
-            {/* Logo MAGAF */}
-            <motion.img 
-              variants={itemVariants}
-              src={logoMagaf} 
-              alt="MAGAF - Centro de Formação Digital" 
-              className="mx-auto mb-8 h-16 w-auto object-contain md:h-20" 
-            />
-
-            {/* Etiqueta de Promoção */}
-            <motion.div variants={itemVariants} className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#E10600]/30 bg-[#E10600]/10 px-4 py-1.5 text-sm font-semibold text-[#E10600] backdrop-blur-sm">
-              <Gift className="h-4 w-4" />
+            {/* Etiqueta de Destaque */}
+            <motion.div 
+              variants={itemVariants} 
+              className="mb-6 inline-flex max-w-full flex-wrap items-center justify-center gap-2 rounded-full border border-[#E10600]/30 bg-[#E10600]/10 px-4 py-1.5 text-xs font-semibold text-[#E10600] backdrop-blur-sm sm:text-sm"
+            >
+              <Gift className="h-4 w-4 shrink-0" />
               <span>MAGAF</span>
             </motion.div>
 
@@ -121,19 +110,15 @@ const HeroSection = () => {
             >
               Centro de Formação<br />
               <span className="flex items-center justify-center gap-3 text-[#E10600]">
-                Digital <motion.div
-                  animate={{ rotate: [0, 10, -10, 0] }}
-                  transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
-                >
-                  <Trees className="h-10 w-10 lg:h-14 lg:w-14" />
-                </motion.div>
+                Digital <GraduationCap className="h-10 w-10 lg:h-14 lg:w-14" />
               </span>
             </motion.h1>
 
             {/* Subtexto */}
-            <motion.p variants={itemVariants} className="mt-6 max-w-lg text-lg leading-relaxed text-white/90 md:text-xl">
-              Neste Natal, invista em novas competências <br className="hidden md:block"/>
-              para o seu negócio e para o <strong className="text-white font-bold">mercado de trabalho.</strong>
+            <motion.p variants={itemVariants} className="mt-6 max-w-lg text-base leading-relaxed text-white/90 md:text-xl">
+              Desenvolva competências práticas em Marketing Digital, Tráfego Pago, 
+              Importação e Inteligência Artificial para <br className="hidden md:block"/> 
+              transformar o seu <strong className="text-white font-bold">futuro profissional.</strong>
             </motion.p>
 
             {/* Botão */}
