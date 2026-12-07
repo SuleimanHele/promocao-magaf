@@ -118,7 +118,7 @@ const HeroSection = () => {
             <motion.p variants={itemVariants} className="mt-6 max-w-lg text-base leading-relaxed text-white/90 md:text-xl">
               Desenvolva competências práticas em Marketing Digital, Tráfego Pago, 
               Importação e Inteligência Artificial para <br className="hidden md:block"/> 
-              transformar o seu <strong className="text-white font-bold">futuro profissional.</strong>
+              transformar o seu futuro.
             </motion.p>
 
             {/* Botão */}
