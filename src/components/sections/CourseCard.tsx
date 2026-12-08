@@ -17,7 +17,7 @@ export function CourseCard({ course }: { course: Formation }) {
         isComingSoon && "opacity-60 cursor-not-allowed"
       )}
     >
-      {/* Imagem sem os badges */}
+      {/* Imagem */}
       <div className="relative aspect-[16/10] overflow-hidden bg-[#f4f4f4]">
         <img
           src={course.image}
@@ -30,6 +30,11 @@ export function CourseCard({ course }: { course: Formation }) {
       {/* Conteúdo */}
       <div className="flex flex-1 flex-col p-5">
         
+        {/* Título (h3) para acessibilidade */}
+        <h3 className="mb-3 text-lg font-bold text-[#0B0B0B]">
+          {course.title}
+        </h3>
+
         {/* Metadados (Duração e Dias) */}
         <div className="mb-4 flex flex-wrap gap-2 text-xs text-[#4B4B4B]">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F5F5F5] px-2.5 py-1">
@@ -42,12 +47,12 @@ export function CourseCard({ course }: { course: Formation }) {
           </span>
         </div>
 
-        {/* Features (chips) */}
+        {/* Features (chips) - contraste melhorado */}
         <div className="mb-5 flex flex-wrap gap-1.5">
           {course.features.slice(0, 3).map((feature) => (
             <span
               key={feature}
-              className="rounded-md border border-[#E5E5E5] bg-white px-2 py-1 text-[10px] font-medium text-[#4B4B4B]"
+              className="rounded-md border border-[#E5E5E5] bg-white px-2 py-1 text-[10px] font-medium text-[#333333]"
             >
               {feature}
             </span>
@@ -58,7 +63,8 @@ export function CourseCard({ course }: { course: Formation }) {
         <div className="mt-auto">
           <div className="mb-3 flex items-end justify-between">
             <div>
-              <span className="block text-[10px] font-semibold uppercase tracking-wider text-[#4B4B4B]">
+              {/* Label pequeno em contraste melhorado */}
+              <span className="block text-[10px] font-semibold uppercase tracking-wider text-[#333333]">
                 Investimento
               </span>
               <span className="text-2xl font-black text-[#E10600]">
@@ -78,13 +84,9 @@ export function CourseCard({ course }: { course: Formation }) {
             <Button
               asChild
               className={cn(
-                // Layout
                 "group/btn relative w-full overflow-hidden rounded-xl px-6 py-3 text-sm font-bold text-white",
-                // Gradiente animado MAGAF
                 "bg-gradient-to-r from-[#E10600] via-[#FF2D2D] to-[#E10600] bg-[length:200%_100%] bg-left",
-                // Sombra vermelha
                 "shadow-[0_8px_20px_-5px_rgba(225,6,0,0.5)]",
-                // Hover
                 "transition-all duration-500",
                 "hover:-translate-y-0.5 hover:bg-right hover:shadow-[0_12px_25px_-5px_rgba(225,6,0,0.7)]",
                 "active:translate-y-0"
@@ -96,9 +98,7 @@ export function CourseCard({ course }: { course: Formation }) {
                 rel="noreferrer"
                 className="flex w-full items-center justify-center gap-2"
               >
-                {/* Brilho deslizante */}
                 <span className="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/30 to-transparent transition-transform duration-700 group-hover/btn:translate-x-full" />
-
                 <span className="relative flex items-center gap-2">
                   Inscrever-me
                   <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover/btn:translate-x-1" />
