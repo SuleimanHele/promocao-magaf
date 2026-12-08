@@ -68,6 +68,9 @@ const HeroSection = () => {
             <img
               src={BACKGROUNDS[current].src}
               alt={BACKGROUNDS[current].alt}
+              // OTIMIZAÇÃO LCP: Carrega a primeira imagem imediatamente, as restantes de forma lazy
+              fetchPriority={current === 0 ? "high" : "auto"}
+              loading={current === 0 ? "eager" : "lazy"}
               className="h-full w-full object-cover"
             />
           </motion.div>

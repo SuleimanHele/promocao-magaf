@@ -7,13 +7,6 @@
       "failureDetails": []
     },
     {
-      "url": "https://formacoes.magaf.ao/og-image.jpg",
-      "status": 200,
-      "state": "OK",
-      "parent": "https://formacoes.magaf.ao/",
-      "failureDetails": []
-    },
-    {
       "url": "https://formacoes.magaf.ao/favicon.ico",
       "status": 200,
       "state": "OK",
@@ -21,28 +14,7 @@
       "failureDetails": []
     },
     {
-      "url": "https://formacoes.magaf.ao/favicon-16x16.png",
-      "status": 200,
-      "state": "OK",
-      "parent": "https://formacoes.magaf.ao/",
-      "failureDetails": []
-    },
-    {
-      "url": "https://formacoes.magaf.ao/favicon-32x32.png",
-      "status": 200,
-      "state": "OK",
-      "parent": "https://formacoes.magaf.ao/",
-      "failureDetails": []
-    },
-    {
-      "url": "https://formacoes.magaf.ao/apple-touch-icon.png",
-      "status": 200,
-      "state": "OK",
-      "parent": "https://formacoes.magaf.ao/",
-      "failureDetails": []
-    },
-    {
-      "url": "https://formacoes.magaf.ao/assets/index-CT2vDQGU.js",
+      "url": "https://formacoes.magaf.ao/assets/index-BKWc2Uy0.js",
       "status": 200,
       "state": "OK",
       "parent": "https://formacoes.magaf.ao/",
@@ -56,7 +28,35 @@
       "failureDetails": []
     },
     {
-      "url": "https://formacoes.magaf.ao/assets/index-NKQ8VFf7.css",
+      "url": "https://formacoes.magaf.ao/assets/index-BbUDOQcV.css",
+      "status": 200,
+      "state": "OK",
+      "parent": "https://formacoes.magaf.ao/",
+      "failureDetails": []
+    },
+    {
+      "url": "https://formacoes.magaf.ao/og-image.jpg",
+      "status": 200,
+      "state": "OK",
+      "parent": "https://formacoes.magaf.ao/",
+      "failureDetails": []
+    },
+    {
+      "url": "https://formacoes.magaf.ao/favicon-32x32.png",
+      "status": 200,
+      "state": "OK",
+      "parent": "https://formacoes.magaf.ao/",
+      "failureDetails": []
+    },
+    {
+      "url": "https://formacoes.magaf.ao/favicon-16x16.png",
+      "status": 200,
+      "state": "OK",
+      "parent": "https://formacoes.magaf.ao/",
+      "failureDetails": []
+    },
+    {
+      "url": "https://formacoes.magaf.ao/apple-touch-icon.png",
       "status": 200,
       "state": "OK",
       "parent": "https://formacoes.magaf.ao/",
@@ -70,14 +70,14 @@
       "failureDetails": []
     },
     {
-      "url": "https://www.googletagmanager.com/ns.html?id=GTM-KQV634V7",
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-KQV634V7",
       "status": 200,
       "state": "OK",
       "parent": "https://formacoes.magaf.ao/",
       "failureDetails": []
     },
     {
-      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-KQV634V7",
+      "url": "https://www.googletagmanager.com/ns.html?id=GTM-KQV634V7",
       "status": 200,
       "state": "OK",
       "parent": "https://formacoes.magaf.ao/",
