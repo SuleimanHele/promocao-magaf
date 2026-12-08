@@ -82,21 +82,21 @@ const HeroSection = () => {
         className="pointer-events-none absolute inset-0 z-0 opacity-20 [background-image:linear-gradient(rgba(255,255,255,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.06)_1px,transparent_1px)] [background-size:56px_56px] [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_85%)]"
       />
 
-      {/* Conteúdo Animado - Aumentei o pt para 40 (160px) no mobile */}
-      <div className="site-container relative z-10 pt-40 pb-20 md:pt-48 md:pb-28">
+      {/* Conteúdo Animado - Totalmente Centralizado */}
+      <div className="site-container relative z-10 flex flex-col items-center pt-40 pb-20 md:pt-48 md:pb-28">
         <motion.div
           variants={containerVariants}
           initial="hidden"
           animate="visible"
-          className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2"
+          className="flex w-full max-w-3xl flex-col items-center text-center"
         >
           
-          <div className="mx-auto flex w-full max-w-xl flex-col items-center text-center">
+          <div className="flex w-full flex-col items-center">
             
             {/* Etiqueta de Destaque */}
             <motion.div 
               variants={itemVariants} 
-              className="mb-6 inline-flex max-w-full flex-wrap items-center justify-center gap-2 rounded-full border border-[#E10600]/30 bg-[#E10600]/10 px-4 py-1.5 text-xs font-semibold text-[#E10600] backdrop-blur-sm sm:text-sm"
+              className="mb-6 inline-flex items-center justify-center gap-2 rounded-full border border-[#E10600]/30 bg-[#E10600]/10 px-4 py-1.5 text-xs font-semibold text-[#E10600] backdrop-blur-sm sm:text-sm"
             >
               <Gift className="h-4 w-4 shrink-0" />
               <span>MAGAF</span>
@@ -115,7 +115,7 @@ const HeroSection = () => {
             </motion.h1>
 
             {/* Subtexto */}
-            <motion.p variants={itemVariants} className="mt-6 max-w-lg text-base leading-relaxed text-white/90 md:text-xl">
+            <motion.p variants={itemVariants} className="mt-6 max-w-2xl text-base leading-relaxed text-white/90 md:text-xl">
               Desenvolva competências práticas em Marketing Digital, Tráfego Pago, 
               Importação e Inteligência Artificial para <br className="hidden md:block"/> 
               transformar o seu futuro.
@@ -134,25 +134,6 @@ const HeroSection = () => {
               </Button>
             </motion.div>
           </div>
-
-          {/* Indicadores do carrossel (desktop) */}
-          <div className="hidden lg:flex lg:justify-end">
-            <div className="flex flex-col items-end gap-3">
-              {BACKGROUNDS.map((_, i) => (
-                <button
-                  key={i}
-                  onClick={() => setCurrent(i)}
-                  aria-label={`Ir para imagem ${i + 1}`}
-                  className={cn(
-                    "h-1 rounded-full transition-all duration-300",
-                    i === current
-                      ? "w-20 bg-[#E10600]"
-                      : "w-12 bg-white/30 hover:bg-white/60"
-                  )}
-                />
-              ))}
-            </div>
-          </div>
         </motion.div>
 
         {/* BARRA DE INFORMAÇÕES Animada */}
@@ -160,7 +141,7 @@ const HeroSection = () => {
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.8, duration: 0.8, ease: "easeOut" }}
-          className="mt-16 grid grid-cols-1 gap-6 rounded-2xl border border-white/10 bg-black/50 p-6 backdrop-blur-md sm:grid-cols-2 lg:flex lg:flex-row lg:items-center lg:justify-between"
+          className="mt-16 grid w-full max-w-4xl grid-cols-1 gap-6 rounded-2xl border border-white/10 bg-black/50 p-6 backdrop-blur-md sm:grid-cols-2 lg:flex lg:flex-row lg:items-center lg:justify-between"
         >
           
           {/* 1. Duração */}
@@ -168,7 +149,7 @@ const HeroSection = () => {
             <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#E10600]/20 text-[#E10600]">
               <CalendarDays className="h-5 w-5" />
             </div>
-            <div>
+            <div className="text-left">
               <p className="text-xs font-medium uppercase tracking-wider text-white/50">Duração</p>
               <p className="font-bold text-white">
                 {courseSchedule.durationDays} dias <span className="text-sm font-normal text-white/60">por curso</span>
@@ -178,12 +159,12 @@ const HeroSection = () => {
 
           <div className="hidden h-10 w-px bg-white/10 lg:block" />
 
-          {/* 3. Horário */}
+          {/* 2. Horário */}
           <div className="flex items-center gap-3">
             <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#E10600]/20 text-[#E10600]">
               <Clock className="h-5 w-5" />
             </div>
-            <div>
+            <div className="text-left">
               <p className="text-xs font-medium uppercase tracking-wider text-white/50">Horário</p>
               <p className="font-bold text-white">
                 {courseSchedule.startTime} às {courseSchedule.endTime}
@@ -193,12 +174,12 @@ const HeroSection = () => {
 
           <div className="hidden h-10 w-px bg-white/10 lg:block" />
 
-          {/* 4. Disponibilidade */}
+          {/* 3. Disponibilidade */}
           <div className="flex items-center gap-3">
             <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#E10600]/20 text-[#E10600]">
               <CalendarCheck className="h-5 w-5" />
             </div>
-            <div>
+            <div className="text-left">
               <p className="text-xs font-medium uppercase tracking-wider text-white/50">Aberto de</p>
               <p className="font-bold text-white">{courseSchedule.availableDays}</p>
             </div>
@@ -206,8 +187,8 @@ const HeroSection = () => {
           
         </motion.div>
 
-        {/* Indicadores do carrossel (mobile) */}
-        <div className="mt-8 flex justify-center gap-2 lg:hidden">
+        {/* Indicadores do carrossel - Centralizados em baixo */}
+        <div className="mt-8 flex justify-center gap-2">
           {BACKGROUNDS.map((_, i) => (
             <button
               key={i}
@@ -215,7 +196,7 @@ const HeroSection = () => {
               aria-label={`Ir para imagem ${i + 1}`}
               className={cn(
                 "h-1 rounded-full transition-all duration-300",
-                i === current ? "w-10 bg-[#E10600]" : "w-6 bg-white/30"
+                i === current ? "w-10 bg-[#E10600]" : "w-6 bg-white/30 hover:bg-white/60"
               )}
             />
           ))}

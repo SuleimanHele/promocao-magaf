@@ -1,4 +1,4 @@
-import { Clock, MapPin, ArrowRight, Flame } from "lucide-react";
+import { Clock, MapPin, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import type { Formation } from "@/components/data/formations";
 import { whatsappUrl, cn } from "@/lib/utils";
@@ -10,44 +10,27 @@ export function CourseCard({ course }: { course: Formation }) {
   return (
     <article
       className={cn(
-        "group relative flex h-full flex-col overflow-hidden rounded-3xl bg-white transition-all duration-300",
+        "group relative flex h-full flex-col overflow-hidden rounded-2xl bg-white transition-all duration-300",
         "border border-[#E5E5E5] shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07)]",
         !isComingSoon &&
           "hover:-translate-y-2 hover:border-[#E10600]/30 hover:shadow-[0_20px_40px_-15px_rgba(225,6,0,0.25)]",
         isComingSoon && "opacity-60 cursor-not-allowed"
       )}
     >
-      {/* Imagem */}
-      <div className="relative aspect-[16/10] overflow-hidden">
+      {/* Imagem sem os badges */}
+      <div className="relative aspect-[16/10] overflow-hidden bg-[#f4f4f4]">
         <img
           src={course.image}
           alt={course.title}
           loading="lazy"
-          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
+          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
-
-        <div className="absolute left-4 top-4 flex items-center gap-1.5 rounded-full bg-white/95 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#0B0B0B] backdrop-blur-md">
-          <span className="h-1.5 w-1.5 rounded-full bg-[#E10600]" />
-          {isComingSoon ? "Em breve" : course.mode}
-        </div>
-
-        {!isComingSoon && (
-          <div className="absolute right-4 top-4 flex items-center gap-1 rounded-full bg-gradient-to-r from-[#E10600] to-[#B80000] px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-white shadow-lg">
-            <Flame className="h-3 w-3" />
-            Promo
-          </div>
-        )}
-
-        <div className="absolute inset-x-0 bottom-0 p-5">
-          <h3 className="font-heading text-xl font-extrabold leading-tight text-white drop-shadow-lg">
-            {course.title}
-          </h3>
-        </div>
       </div>
 
       {/* Conteúdo */}
       <div className="flex flex-1 flex-col p-5">
+        
+        {/* Metadados (Duração e Dias) */}
         <div className="mb-4 flex flex-wrap gap-2 text-xs text-[#4B4B4B]">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F5F5F5] px-2.5 py-1">
             <Clock className="h-3.5 w-3.5 text-[#E10600]" />
@@ -59,6 +42,7 @@ export function CourseCard({ course }: { course: Formation }) {
           </span>
         </div>
 
+        {/* Features (chips) */}
         <div className="mb-5 flex flex-wrap gap-1.5">
           {course.features.slice(0, 3).map((feature) => (
             <span
@@ -70,6 +54,7 @@ export function CourseCard({ course }: { course: Formation }) {
           ))}
         </div>
 
+        {/* Preço + CTA */}
         <div className="mt-auto">
           <div className="mb-3 flex items-end justify-between">
             <div>

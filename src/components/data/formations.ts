@@ -40,7 +40,7 @@ export const formations: Formation[] = [
     duration: "2 dias por curso",
     day: "Segunda a Sábado",
     price: "25.000 Kz",
-    features: ["Meta Ads", "Google Ads", "Segmentação"],
+    features: ["Facebook Ads", "Instagram Ads", "Segmentação"],
     isAvailable: true,
   },
   {
@@ -64,7 +64,7 @@ export const formations: Formation[] = [
     duration: "2 dias por curso",
     day: "Segunda a Sábado",
     price: "25.000 Kz",
-    features: ["ChatGPT", "Automação", "Produtividade"],
+    features: ["Automação", "Produtividade"],
     isAvailable: true,
   },
 ];

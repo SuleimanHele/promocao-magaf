@@ -28,7 +28,7 @@ const itemVariants: Variants = {
 const ContactSection = () => {
   return (
     <section
-      className="bg-[#E10600] py-16 md:py-24 overflow-hidden"
+      className="bg-[#E10600] py-16 md:py-24 overflow-hidden scroll-mt-24"
       id="contactos"
       aria-labelledby="contact-title"
     >
@@ -63,7 +63,7 @@ const ContactSection = () => {
           className="mt-8 flex flex-col justify-center gap-4 sm:flex-row"
         >
           {/* Botão WhatsApp - Fundo Branco, Texto Verde */}
-          <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+          <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }} className="w-full sm:w-auto">
             <WhatsAppButton
               variant="whatsapp"
               size="lg"
@@ -73,7 +73,7 @@ const ContactSection = () => {
           </motion.div>
 
           {/* Botão Telefone */}
-          <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+          <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }} className="w-full sm:w-auto">
             <Button
               asChild
               variant="outline"

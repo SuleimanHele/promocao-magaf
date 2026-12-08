@@ -25,7 +25,7 @@ const itemVariants: Variants = {
 const CoursesSection = () => {
   return (
     <section
-      className="section-space bg-background"
+      className="section-space bg-background scroll-mt-24"
       id="formacoes"
       aria-labelledby="courses-title"
     >
@@ -54,7 +54,7 @@ const CoursesSection = () => {
           className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4"
         >
           {formations.map((course) => (
-            <motion.div key={course.id} variants={itemVariants}>
+            <motion.div key={course.id} variants={itemVariants} className="h-full">
               <CourseCard course={course} />
             </motion.div>
           ))}

@@ -90,7 +90,7 @@ const Footer = () => {
             </ul>
             <div className="mt-5 flex items-center gap-3 text-white/60">
               <a 
-                href="https://www.instagram.com/magaf.ao" // Substitui pelo link real do Instagram
+                href="https://www.instagram.com/magaf_formacao_digital" 
                 target="_blank" 
                 rel="noreferrer" 
                 aria-label="Instagram" 
@@ -99,13 +99,35 @@ const Footer = () => {
                 <Instagram className="h-5 w-5" />
               </a>
               <a 
-                href="https://www.facebook.com/magaf.ao" // Substitui pelo link real do Facebook
+                href="https://www.facebook.com/share/18tMiBZLMS/?mibextid=wwXIfr" 
                 target="_blank" 
                 rel="noreferrer" 
                 aria-label="Facebook" 
                 className="hover:text-[#E10600] transition"
               >
                 <Facebook className="h-5 w-5" />
+              </a>
+              {/* Ícone do TikTok em SVG (para manter a consistência) */}
+              <a 
+                href="https://www.tiktok.com/@magaf02?_r=1&_t=ZS-9Bx8JO0GKtm" 
+                target="_blank" 
+                rel="noreferrer" 
+                aria-label="TikTok" 
+                className="hover:text-[#E10600] transition"
+              >
+                <svg 
+                  xmlns="http://www.w3.org/2000/svg" 
+                  width="20" 
+                  height="20" 
+                  viewBox="0 0 24 24" 
+                  fill="none" 
+                  stroke="currentColor" 
+                  strokeWidth="2" 
+                  strokeLinecap="round" 
+                  strokeLinejoin="round"
+                >
+                  <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+                </svg>
               </a>
               <a 
                 href={whatsappUrl(GENERAL_MESSAGE)} 
