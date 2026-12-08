@@ -4,18 +4,14 @@ import { courseSchedule, magafContact } from "@/lib/magaf-content";
 import WhatsAppButton from "@/components/common/WhatsAppButton";
 import { Button } from "@/components/ui/button";
 
-// Variantes para o container (efeito cascata)
 const containerVariants: Variants = {
   hidden: { opacity: 0 },
   visible: {
     opacity: 1,
-    transition: {
-      staggerChildren: 0.2,
-    },
+    transition: { staggerChildren: 0.2 },
   },
 };
 
-// Variantes para os itens individuais
 const itemVariants: Variants = {
   hidden: { opacity: 0, y: 30 },
   visible: {
@@ -40,7 +36,6 @@ const ContactSection = () => {
         className="site-container mx-auto max-w-4xl text-center"
       >
         
-        {/* Título Animado */}
         <motion.h2
           variants={itemVariants}
           id="contact-title"
@@ -49,20 +44,18 @@ const ContactSection = () => {
           Fale com a equipa MAGAF.
         </motion.h2>
         
-        {/* Subtítulo Animado */}
+        {/* Subtítulo em branco puro para contraste máximo */}
         <motion.p
           variants={itemVariants}
-          className="mx-auto mt-4 max-w-xl text-white/90"
+          className="mx-auto mt-4 max-w-xl text-white"
         >
           Precisa de mais informações sobre as nossas formações? Estamos disponíveis para ajudar.
         </motion.p>
 
-        {/* Botões de Ação Animados */}
         <motion.div
           variants={itemVariants}
           className="mt-8 flex flex-col justify-center gap-4 sm:flex-row"
         >
-          {/* Botão WhatsApp - Fundo Branco, Texto Verde */}
           <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }} className="w-full sm:w-auto">
             <WhatsAppButton
               variant="whatsapp"
@@ -72,7 +65,6 @@ const ContactSection = () => {
             />
           </motion.div>
 
-          {/* Botão Telefone */}
           <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }} className="w-full sm:w-auto">
             <Button
               asChild
@@ -87,17 +79,17 @@ const ContactSection = () => {
           </motion.div>
         </motion.div>
 
-        {/* Informações Essenciais Animadas */}
+        {/* Informações Essenciais - Texto branco puro e divisória branca */}
         <motion.div
           variants={itemVariants}
-          className="mt-12 flex flex-col items-center justify-center gap-4 text-sm text-white/80 sm:flex-row sm:gap-8"
+          className="mt-12 flex flex-col items-center justify-center gap-4 text-sm text-white sm:flex-row sm:gap-8"
         >
           <div className="flex items-center gap-2">
             <MapPin className="h-4 w-4 text-white" />
             <span>{courseSchedule.location}</span>
           </div>
           
-          <div className="hidden h-4 w-px bg-white/30 sm:block" />
+          <div className="hidden h-4 w-px bg-white sm:block" />
           
           <div className="flex items-center gap-2">
             <Clock className="h-4 w-4 text-white" />

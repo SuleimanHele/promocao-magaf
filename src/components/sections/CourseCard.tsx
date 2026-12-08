@@ -30,24 +30,23 @@ export function CourseCard({ course }: { course: Formation }) {
       {/* Conteúdo */}
       <div className="flex flex-1 flex-col p-5">
         
-        {/* Título (h3) para acessibilidade */}
         <h3 className="mb-3 text-lg font-bold text-[#0B0B0B]">
           {course.title}
         </h3>
 
-        {/* Metadados (Duração e Dias) */}
-        <div className="mb-4 flex flex-wrap gap-2 text-xs text-[#4B4B4B]">
+        {/* Metadados - Ícones alterados para #C00000 para melhor contraste */}
+        <div className="mb-4 flex flex-wrap gap-2 text-xs text-[#333333]">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F5F5F5] px-2.5 py-1">
-            <Clock className="h-3.5 w-3.5 text-[#E10600]" />
+            <Clock className="h-3.5 w-3.5 text-[#C00000]" />
             {course.duration}
           </span>
           <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F5F5F5] px-2.5 py-1">
-            <MapPin className="h-3.5 w-3.5 text-[#E10600]" />
+            <MapPin className="h-3.5 w-3.5 text-[#C00000]" />
             {course.day}
           </span>
         </div>
 
-        {/* Features (chips) - contraste melhorado */}
+        {/* Features (chips) */}
         <div className="mb-5 flex flex-wrap gap-1.5">
           {course.features.slice(0, 3).map((feature) => (
             <span
@@ -63,11 +62,11 @@ export function CourseCard({ course }: { course: Formation }) {
         <div className="mt-auto">
           <div className="mb-3 flex items-end justify-between">
             <div>
-              {/* Label pequeno em contraste melhorado */}
               <span className="block text-[10px] font-semibold uppercase tracking-wider text-[#333333]">
                 Investimento
               </span>
-              <span className="text-2xl font-black text-[#E10600]">
+              {/* Preço alterado para #C00000 */}
+              <span className="text-2xl font-black text-[#C00000]">
                 {course.price}
               </span>
             </div>
