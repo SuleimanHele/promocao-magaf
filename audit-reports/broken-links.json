@@ -7,20 +7,6 @@
       "failureDetails": []
     },
     {
-      "url": "https://formacoes.magaf.ao/favicon.ico",
-      "status": 200,
-      "state": "OK",
-      "parent": "https://formacoes.magaf.ao/",
-      "failureDetails": []
-    },
-    {
-      "url": "https://formacoes.magaf.ao/assets/index-DAhI_pa0.js",
-      "status": 200,
-      "state": "OK",
-      "parent": "https://formacoes.magaf.ao/",
-      "failureDetails": []
-    },
-    {
       "url": "https://formacoes.magaf.ao/site.webmanifest",
       "status": 200,
       "state": "OK",
@@ -29,6 +15,20 @@
     },
     {
       "url": "https://formacoes.magaf.ao/assets/index-DOvSmbqG.css",
+      "status": 200,
+      "state": "OK",
+      "parent": "https://formacoes.magaf.ao/",
+      "failureDetails": []
+    },
+    {
+      "url": "https://formacoes.magaf.ao/favicon.ico",
+      "status": 200,
+      "state": "OK",
+      "parent": "https://formacoes.magaf.ao/",
+      "failureDetails": []
+    },
+    {
+      "url": "https://formacoes.magaf.ao/assets/index-DCy4e2BY.js",
       "status": 200,
       "state": "OK",
       "parent": "https://formacoes.magaf.ao/",
@@ -49,13 +49,6 @@
       "failureDetails": []
     },
     {
-      "url": "https://formacoes.magaf.ao/apple-touch-icon.png",
-      "status": 200,
-      "state": "OK",
-      "parent": "https://formacoes.magaf.ao/",
-      "failureDetails": []
-    },
-    {
       "url": "https://formacoes.magaf.ao/favicon-16x16.png",
       "status": 200,
       "state": "OK",
@@ -63,7 +56,14 @@
       "failureDetails": []
     },
     {
-      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-KQV634V7",
+      "url": "https://formacoes.magaf.ao/apple-touch-icon.png",
+      "status": 200,
+      "state": "OK",
+      "parent": "https://formacoes.magaf.ao/",
+      "failureDetails": []
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap",
       "status": 200,
       "state": "OK",
       "parent": "https://formacoes.magaf.ao/",
@@ -77,7 +77,7 @@
       "failureDetails": []
     },
     {
-      "url": "https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap",
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-KQV634V7",
       "status": 200,
       "state": "OK",
       "parent": "https://formacoes.magaf.ao/",

@@ -69,7 +69,7 @@ export const courseSchedule: CourseSchedule = {
   durationDays: 2,
   location: "Luanda-Angola",
   startTime: "09:00",
-  endTime: "17:00",
+  endTime: "12:00",
   availableDays: "Segunda a sábado",
 };
 
